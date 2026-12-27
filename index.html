@@ -53,8 +53,14 @@
 .footer-brand .brand-mark b{font-size:21px}
 .footer-brand .brand-mark small{font-size:7px;margin-top:1px}
 .hero-stamp{display:none!important}
-  .brand-logo{display:block;width:56px;height:48px;object-fit:cover;object-position:center 61%;mix-blend-mode:multiply;flex:none}
-.footer-brand .brand-logo{width:44px;height:38px;object-position:center 61%}
+  .brand-logo-crop{display:block;position:relative;width:76px;height:64px;overflow:hidden;flex:none}
+.brand-logo{position:absolute;display:block;width:154px;height:154px;max-width:none;left:-35px;top:-40px;mix-blend-mode:multiply}
+.brand-name{font-size:17px}
+.brand-name small{font-size:10px;letter-spacing:.17em}
+.footer-brand .brand-logo-crop{width:54px;height:48px}
+.footer-brand .brand-logo{width:110px;height:110px;left:-25px;top:-28px}
+.footer-brand .brand-name{font-size:13px}
+.footer-brand .brand-name small{font-size:8px}
   </style>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.gabrielabarros.com.br/">
@@ -76,7 +82,7 @@
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T2MDT7H" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Gabriela Barros, início"><img class="brand-logo" src="assets/images/logo-gb-mkt-original.png" alt=""><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a>
+    <a class="brand" href="#inicio" aria-label="Gabriela Barros, início"><span class="brand-logo-crop" aria-hidden="true"><img class="brand-logo" src="assets/images/logo-gb-mkt-original.png" alt=""></span><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
       <a href="#atuacao">Atuação</a><a href="#metodo">Como funciona</a><a href="#conteudo">Conteúdo</a>
@@ -113,7 +119,7 @@
     <section class="content-section" id="conteudo"><div class="page-wrap"><div class="content-heading"><div><p class="eyebrow"><span></span> Ideias em movimento</p><h2>Informação que aproxima.<br><em>Estratégia que posiciona.</em></h2></div><a class="quiet-link" href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram <span aria-hidden="true">↗</span></a></div><div class="editorial-grid"><article class="editorial-card"><img class="editorial-image" src="assets/images/estrategia-editorial.png" alt="Caderno aberto em uma mesa de planejamento"><div class="editorial-body"><span>POSICIONAMENTO</span><strong>O que faz o seu trabalho ser reconhecido?</strong><small>Uma conversa sobre valor e presença digital.</small></div></article><article class="editorial-card"><img class="editorial-image" src="assets/images/cuidado-e-comunicacao.png" alt="Mãos de profissional de saúde organizando materiais de consulta"><div class="editorial-body"><span>COMUNICAÇÃO</span><strong>Conteúdo relevante também cria conexão.</strong><small>Clareza para falar com as pessoas certas.</small></div></article><article class="editorial-card"><img class="editorial-image" src="assets/images/presenca-medica.png" alt="Profissional de saúde entrando em uma sala de atendimento"><div class="editorial-body"><span>MARKETING MÉDICO</span><strong>Consistência constrói autoridade.</strong><small>Estratégia aplicada à rotina real.</small></div></article></div><p class="instagram-link">Encontre mais reflexões em <a href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">@gabriela.mktmedico</a></p></div></section>
     <section class="contact-section page-wrap" id="contato"><div class="contact-heading"><p class="eyebrow"><span></span> Vamos começar?</p><h2>Seu próximo passo pode ser uma <em>boa conversa.</em></h2></div><div class="contact-aside"><p>Me conte sobre sua especialidade e o que você quer construir no digital. A gente pensa no caminho juntos.</p><div class="contact-actions"><a class="button button-dark" href="https://wa.me/5567992085115" target="_blank" rel="noopener noreferrer">Fale comigo no WhatsApp</a><a class="quiet-link" href="mailto:gabirolimdebarros@gmail.com">Prefere e-mail? <span aria-hidden="true">↗</span></a></div></div></section>
   </main>
-  <footer class="site-footer"><div class="page-wrap footer-inner"><a class="brand footer-brand" href="#inicio"><img class="brand-logo" src="assets/images/logo-gb-mkt-original.png" alt=""><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a><span class="copyright">© <span id="year">2026</span> Gabriela Barros</span><a href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></footer>
+  <footer class="site-footer"><div class="page-wrap footer-inner"><a class="brand footer-brand" href="#inicio"><span class="brand-logo-crop" aria-hidden="true"><img class="brand-logo" src="assets/images/logo-gb-mkt-original.png" alt=""></span><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a><span class="copyright">© <span id="year">2026</span> Gabriela Barros</span><a href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></footer>
   <script>
     const menuButton=document.querySelector('.menu-toggle');
     const nav=document.querySelector('.site-nav');
