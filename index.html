@@ -18,16 +18,44 @@
 @media(max-width:640px){html{scroll-padding-top:76px}.page-wrap,.site-header{width:calc(100% - 40px)}.site-header{height:72px}.menu-toggle{display:flex;width:42px;height:42px;border:1px solid var(--line);background:transparent;align-items:center;justify-content:center;gap:5px;flex-direction:column}.menu-toggle span{display:block;width:16px;height:1px;background:var(--ink)}.site-nav{display:none;position:absolute;top:71px;left:-20px;right:-20px;padding:15px 20px 22px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.site-nav.is-open{display:flex}.site-nav>a{padding:12px 0}.site-nav .nav-cta{margin-top:7px;text-align:center}.hero{grid-template-columns:1fr;gap:35px;padding-block:60px 48px}.hero h1{font-size:clamp(50px,13vw,68px);max-width:540px}.hero-lede{font-size:14px}.hero-signature{margin-top:30px}.hero-visual{min-height:355px}.visual-paper{width:min(330px,85%);height:350px}.visual-paper:before{width:280px;height:280px;left:calc(50% - 140px);top:36px}.visual-paper:after{width:200px;height:200px;left:calc(50% - 100px);top:76px}.visual-note{right:0;bottom:19px}.brand-line-inner{justify-content:center;gap:10px 15px;flex-wrap:wrap;font-size:8px}.brand-line-inner span:nth-of-type(4),.brand-line-inner i:nth-of-type(4){display:none}.section{padding-block:73px}.section-intro,.process-section,.manifesto-inner,.contact-section{grid-template-columns:1fr;gap:24px}.section-intro{margin-bottom:32px}.section-intro h2,.process-copy h2{font-size:42px}.intro-aside{font-size:13px}.service-grid{grid-template-columns:1fr}.service-card,.service-card+.service-card{min-height:0;padding:20px 0 23px;border-left:0}.service-card h3{margin:18px 0 8px}.service-card p{max-width:450px}.manifesto{padding-block:67px}.manifesto-aside{margin-top:18px}.manifesto blockquote{font-size:36px}.process-copy h2{margin-bottom:15px}.content-section{padding-block:68px}.content-heading{align-items:start;flex-direction:column;margin-bottom:25px}.content-heading h2{font-size:38px}.editorial-grid{grid-template-columns:1fr;gap:9px}.editorial-card{aspect-ratio:1.5;padding:18px 19px}.editorial-card strong{font-size:24px}.instagram-link{text-align:left}.contact-section{padding-block:70px}.contact-heading h2{font-size:49px}.footer-inner{align-items:flex-start;flex-wrap:wrap}.copyright{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
+  :root{--paper:#f8f8f6;--line:#dedfda;--dark:#292d2d;--muted:#626762}
+.brand-mark{width:43px;height:43px;border:0;border-radius:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:0;color:#666862;letter-spacing:-.08em;line-height:.82}
+.brand-mark b{font:700 24px/.78 var(--display);letter-spacing:-.105em}
+.brand-mark small{font:700 9px/1.05 var(--display);letter-spacing:-.035em}
+.footer-brand .brand-mark{width:36px;height:36px;font-size:inherit}
+.footer-brand .brand-mark b{font-size:20px}
+.footer-brand .brand-mark small{font-size:8px}
+.hero{grid-template-columns:1.02fr .98fr;gap:6%;min-height:620px}
+.hero-visual{min-height:500px;align-self:stretch;overflow:hidden;display:block;background:#d4d2cb}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% center}
+.hero-photo-shade{position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(25,29,29,.6))}
+.hero-caption{position:absolute;left:27px;right:78px;bottom:28px;color:#fff;display:flex;flex-direction:column;gap:10px}
+.hero-caption span{font-size:9px;text-transform:uppercase;letter-spacing:.16em;font-weight:600}
+.hero-caption strong{font:500 clamp(24px,2.7vw,34px)/1.08 var(--display);letter-spacing:-.055em;max-width:360px}
+.hero-stamp{position:absolute;right:18px;top:18px;width:52px;height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--paper);color:#62645e;line-height:.84;box-shadow:0 5px 20px #191c1c18}
+.hero-stamp b{font:700 25px/.8 var(--display);letter-spacing:-.11em}
+.hero-stamp small{font:700 9px/1 var(--display);letter-spacing:-.04em}
+.content-section{background:#eeefec}
+.editorial-grid{gap:16px}
+.editorial-card{aspect-ratio:auto;display:flex;flex-direction:column;justify-content:flex-start;padding:0;overflow:hidden;background:#f8f8f6;color:var(--ink)}
+.editorial-card:after{display:none}
+.editorial-image{display:block;width:100%;aspect-ratio:1.34;object-fit:cover}
+.editorial-body{min-height:202px;padding:19px 20px 22px;display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.editorial-body span,.editorial-body small{position:relative;z-index:1;text-transform:uppercase;letter-spacing:.12em;font-size:8px}
+.editorial-body strong{position:relative;z-index:1;max-width:270px;font:500 clamp(19px,2vw,25px)/1.12 var(--display);letter-spacing:-.045em}
+.editorial-body small{max-width:240px;line-height:1.5;opacity:.75}
+@media(max-width:850px){.hero{min-height:540px;grid-template-columns:1fr .9fr;gap:4%}.hero-visual{min-height:420px}.hero-caption{left:20px;right:56px}.editorial-body{min-height:215px;padding:17px}}
+@media(max-width:640px){.hero{grid-template-columns:1fr;gap:30px;padding-block:52px 48px}.hero-visual{min-height:390px}.hero-photo{object-position:58% center}.hero-caption{left:20px;right:70px;bottom:21px}.hero-stamp{right:14px;top:14px;width:46px;height:46px}.editorial-grid{grid-template-columns:1fr;gap:13px}.editorial-card{display:grid;grid-template-columns:.85fr 1.15fr;align-items:stretch}.editorial-image{height:100%;min-height:190px;aspect-ratio:auto}.editorial-body{min-height:0;padding:17px 15px;gap:10px}.editorial-body strong{font-size:20px}}
   </style>
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.gabrielabarros.com.br/">
   <meta property="og:title" content="Gabriela Barros | Marketing Médico">
   <meta property="og:description" content="Posicionamento estratégico para médicos e profissionais da saúde.">
-  <meta property="og:image" content="https://www.gabrielabarros.com.br/imagens/logo-site2.png">
+  <meta property="og:image" content="https://www.gabrielabarros.com.br/assets/images/hero-consulta-original.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Gabriela Barros | Marketing Médico">
   <meta name="twitter:description" content="Posicionamento estratégico para médicos e profissionais da saúde.">
-  <meta name="twitter:image" content="https://www.gabrielabarros.com.br/imagens/logo-site2.png">
+  <meta name="twitter:image" content="https://www.gabrielabarros.com.br/assets/images/hero-consulta-original.png">
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-T2MDT7H');</script>
   <!-- Google Analytics and Ads -->
@@ -39,7 +67,7 @@
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T2MDT7H" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Gabriela Barros, início"><span class="brand-mark">gb</span><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a>
+    <a class="brand" href="#inicio" aria-label="Gabriela Barros, início"><span class="brand-mark" aria-hidden="true"><b>gb</b><small>mkt</small></span><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span></span><span></span></button>
     <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
       <a href="#atuacao">Atuação</a><a href="#metodo">Como funciona</a><a href="#conteudo">Conteúdo</a>
@@ -55,13 +83,11 @@
         <div class="hero-actions"><a class="button button-dark" href="#contato">Vamos conversar</a><a class="quiet-link" href="#atuacao">Conheça meu trabalho <span aria-hidden="true">↘</span></a></div>
         <p class="hero-signature">Gabriela Barros <span>•</span> Marketing Médico</p>
       </div>
-      <div class="hero-visual" aria-label="Composição editorial de marca">
-        <div class="visual-paper">
-          <div class="visual-top"><span>Estratégia com intenção</span><span>GB / 01</span></div>
-          <div class="visual-center"><span class="visual-rule"></span><strong>Presença<br>que comunica<br><em>valor.</em></strong><span class="visual-circle"></span></div>
-          <div class="visual-bottom"><span>Marketing para a saúde</span><span>Clareza · Confiança</span></div>
-        </div>
-        <div class="visual-note"><span class="note-dot"></span><span>O seu trabalho,<br>bem posicionado.</span></div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="assets/images/hero-consulta-original.png" alt="Profissional de saúde em conversa com uma paciente em consultório acolhedor">
+        <div class="hero-photo-shade"></div>
+        <div class="hero-caption"><span>Marketing médico · Estratégia com intenção</span><strong>Presença que comunica valor.</strong></div>
+        <div class="hero-stamp" aria-hidden="true"><b>gb</b><small>mkt</small></div>
       </div>
     </section>
     <section class="brand-line" aria-label="Pilares"><div class="page-wrap brand-line-inner"><span>Clareza</span><i>✳</i><span>Estratégia</span><i>✳</i><span>Autoridade</span><i>✳</i><span>Conexão</span><i>✳</i><span>Consistência</span></div></section>
@@ -75,10 +101,10 @@
     </section>
     <section class="manifesto"><div class="page-wrap manifesto-inner"><div><p class="eyebrow eyebrow-light"><span></span> Uma ideia que guia</p><p class="manifesto-aside">Marketing médico pede responsabilidade, intenção e respeito à individualidade de cada profissional.</p></div><blockquote>Não é sobre aparecer mais. É sobre ser lembrado pelo que você faz de <em>melhor.</em></blockquote></div></section>
     <section class="section page-wrap process-section" id="metodo"><div class="process-copy"><p class="eyebrow"><span></span> Como funciona</p><h2>Estratégia antes de calendário.</h2><p>Todo projeto começa com escuta. Primeiro entendemos a sua prática e seus objetivos. Depois, traduzimos isso em uma comunicação consistente.</p></div><div class="process-list"><article class="process-step"><span>01</span><div><h3>Imersão</h3><p>Trajetória, especialidade, público e objetivos.</p></div></article><article class="process-step"><span>02</span><div><h3>Direção</h3><p>Posicionamento, temas centrais e linguagem da marca.</p></div></article><article class="process-step"><span>03</span><div><h3>Presença</h3><p>Conteúdo alinhado à estratégia e à sua rotina profissional.</p></div></article></div></section>
-    <section class="content-section" id="conteudo"><div class="page-wrap"><div class="content-heading"><div><p class="eyebrow"><span></span> Ideias em movimento</p><h2>Informação que aproxima.<br><em>Estratégia que posiciona.</em></h2></div><a class="quiet-link" href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram <span aria-hidden="true">↗</span></a></div><div class="editorial-grid"><article class="editorial-card card-light"><span>POSICIONAMENTO</span><strong>O que faz o seu trabalho ser reconhecido?</strong><small>Uma conversa sobre valor e presença digital.</small></article><article class="editorial-card card-mid"><span>COMUNICAÇÃO</span><strong>Conteúdo relevante também cria conexão.</strong><small>Clareza para falar com as pessoas certas.</small></article><article class="editorial-card card-dark"><span>MARKETING MÉDICO</span><strong>Consistência constrói autoridade.</strong><small>Estratégia aplicada à rotina real.</small></article></div><p class="instagram-link">Encontre mais reflexões em <a href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">@gabriela.mktmedico</a></p></div></section>
+    <section class="content-section" id="conteudo"><div class="page-wrap"><div class="content-heading"><div><p class="eyebrow"><span></span> Ideias em movimento</p><h2>Informação que aproxima.<br><em>Estratégia que posiciona.</em></h2></div><a class="quiet-link" href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram <span aria-hidden="true">↗</span></a></div><div class="editorial-grid"><article class="editorial-card"><img class="editorial-image" src="assets/images/estrategia-editorial.png" alt="Caderno aberto em uma mesa de planejamento"><div class="editorial-body"><span>POSICIONAMENTO</span><strong>O que faz o seu trabalho ser reconhecido?</strong><small>Uma conversa sobre valor e presença digital.</small></div></article><article class="editorial-card"><img class="editorial-image" src="assets/images/cuidado-e-comunicacao.png" alt="Mãos de profissional de saúde organizando materiais de consulta"><div class="editorial-body"><span>COMUNICAÇÃO</span><strong>Conteúdo relevante também cria conexão.</strong><small>Clareza para falar com as pessoas certas.</small></div></article><article class="editorial-card"><img class="editorial-image" src="assets/images/presenca-medica.png" alt="Profissional de saúde entrando em uma sala de atendimento"><div class="editorial-body"><span>MARKETING MÉDICO</span><strong>Consistência constrói autoridade.</strong><small>Estratégia aplicada à rotina real.</small></div></article></div><p class="instagram-link">Encontre mais reflexões em <a href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">@gabriela.mktmedico</a></p></div></section>
     <section class="contact-section page-wrap" id="contato"><div class="contact-heading"><p class="eyebrow"><span></span> Vamos começar?</p><h2>Seu próximo passo pode ser uma <em>boa conversa.</em></h2></div><div class="contact-aside"><p>Me conte sobre sua especialidade e o que você quer construir no digital. A gente pensa no caminho juntos.</p><div class="contact-actions"><a class="button button-dark" href="https://wa.me/5567992085115" target="_blank" rel="noopener noreferrer">Fale comigo no WhatsApp</a><a class="quiet-link" href="mailto:gabirolimdebarros@gmail.com">Prefere e-mail? <span aria-hidden="true">↗</span></a></div></div></section>
   </main>
-  <footer class="site-footer"><div class="page-wrap footer-inner"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">gb</span><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a><span class="copyright">© <span id="year">2026</span> Gabriela Barros</span><a href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></footer>
+  <footer class="site-footer"><div class="page-wrap footer-inner"><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><b>gb</b><small>mkt</small></span><span class="brand-name">Gabriela Barros<small>Marketing Médico</small></span></a><span class="copyright">© <span id="year">2026</span> Gabriela Barros</span><a href="https://www.instagram.com/gabriela.mktmedico/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></footer>
   <script>
     const menuButton=document.querySelector('.menu-toggle');
     const nav=document.querySelector('.site-nav');
