@@ -40,3 +40,6 @@
 .footer-brand .brand-mark b{font-size:21px}
 .footer-brand .brand-mark small{font-size:7px;margin-top:1px}
 .hero-stamp{display:none!important}
+
+.brand-logo{display:block;width:56px;height:48px;object-fit:cover;object-position:center 61%;mix-blend-mode:multiply;flex:none}
+.footer-brand .brand-logo{width:44px;height:38px;object-position:center 61%}
